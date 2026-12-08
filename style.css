@@ -1,0 +1,132 @@
+:root {
+  --font: "Roboto", sans-serif;
+  --background: #8a51fc;
+  --background-main: #f4f4f4;
+  --background-button: #772fd3;
+  --border-option: #bbbbbb;
+  --main-color: #777777;
+  --secondary-color: #555555;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: var(--font);
+}
+
+body {
+  background-color: var(--background);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+header > img {
+  width: 200px;
+}
+
+main {
+  background-color: var(--background-main);
+  width: 375px;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+main > #form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin: 10px 5px;
+}
+
+main label,
+p.currency {
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--main-color);
+}
+
+main select,
+main input {
+  background-color: #ffffff;
+  color: var(--secondary-color);
+  font-size: 16px;
+  font-weight: 700;
+  width: 95%;
+  border: 2px solid var(--border-option);
+  padding: 15px;
+  border-radius: 3px;
+}
+
+main select {
+  appearance: none;
+  cursor: pointer;
+}
+
+main button {
+  font-weight: 700;
+  color: var(--secondary-color);
+  cursor: pointer;
+  font-size: 18px;
+  background-color: var(--background-button);
+  color: #ffffff;
+  text-align: center;
+  border: none;
+  border-radius: 10px;
+  width: 95%;
+  height: 60px;
+}
+
+button:hover {
+  opacity: .8;
+  transition: opacity .7s ease;
+}
+
+button:active {
+  opacity: .3;
+}
+
+#convert {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  width: 100%;
+  border: 2px solid var(--background-button);
+  border-radius: 15px;
+  padding: 10px;
+}
+
+.moeda-converter,
+.moeda-convertida {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+}
+
+#convert img {
+  width: 50px;
+  height: auto;
+}
+
+p.currency-value {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--secondary-color);
+}
+
+@media screen and (max-width: 560px) {
+  header {
+    display: none;
+  }
+
+  body {
+    background-color: var(--background-main);
+  }
+
+  main {
+    width: 100%;
+  }
+}
